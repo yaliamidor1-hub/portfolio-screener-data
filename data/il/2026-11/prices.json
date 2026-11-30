@@ -1,207 +1,207 @@
 {
   "month": "2026-11",
-  "generatedAt": "2026-11-29T13:05:55.214Z",
+  "generatedAt": "2026-11-30T15:03:40.924Z",
   "note": "TASE last price as published by Bizportal (source URL per price); price in agorot",
   "prices": [
     {
       "securityNumber": "731018",
-      "price": 23480,
+      "price": 24560,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/731018",
-      "marketCap": 2488413
+      "marketCap": 2602871
     },
     {
       "securityNumber": "1171818",
-      "price": 730.1,
+      "price": 757,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/1171818",
-      "marketCap": 150720
+      "marketCap": 156273
     },
     {
       "securityNumber": "175018",
-      "price": 34500,
+      "price": 34190,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/175018",
-      "marketCap": 4890923
+      "marketCap": 4846975
     },
     {
       "securityNumber": "770016",
-      "price": 210.5,
+      "price": 214.1,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/770016",
-      "marketCap": 407711
+      "marketCap": 414683
     },
     {
       "securityNumber": "366013",
-      "price": 519,
+      "price": 522,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/366013",
-      "marketCap": 2414503
+      "marketCap": 2428460
     },
     {
       "securityNumber": "454017",
-      "price": 2136,
+      "price": 2273,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/454017",
-      "marketCap": 972705
+      "marketCap": 1035093
     },
     {
       "securityNumber": "1080597",
-      "price": 182.1,
+      "price": 185.9,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/1080597",
-      "marketCap": 217292
+      "marketCap": 221827
     },
     {
       "securityNumber": "1184985",
-      "price": 3280,
+      "price": 3393,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/1184985",
-      "marketCap": 1683570
+      "marketCap": 1741571
     },
     {
       "securityNumber": "354019",
-      "price": 33800,
+      "price": 34230,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/354019",
-      "marketCap": 3088560
+      "marketCap": 3127852
     },
     {
       "securityNumber": "127019",
-      "price": 35560,
+      "price": 37030,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/127019",
-      "marketCap": 3459008
+      "marketCap": 3601998
     },
     {
       "securityNumber": "1081843",
-      "price": 10540,
+      "price": 10750,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/1081843",
-      "marketCap": 8980761
+      "marketCap": 9159695
     },
     {
       "securityNumber": "1170893",
-      "price": 2119,
+      "price": 2116,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/1170893",
-      "marketCap": 1295803
+      "marketCap": 1293968
     },
     {
       "securityNumber": "338012",
-      "price": 4889,
+      "price": 5180,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/338012",
-      "marketCap": 658385
+      "marketCap": 697573
     },
     {
       "securityNumber": "1141969",
-      "price": 11000,
+      "price": 11850,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/1141969",
-      "marketCap": 13701192
+      "marketCap": 14759921
     },
     {
       "securityNumber": "1095785",
-      "price": 961.4,
+      "price": 1050,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/1095785",
-      "marketCap": 144595
+      "marketCap": 157920
     },
     {
       "securityNumber": "1175439",
-      "price": 3745,
+      "price": 3797,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/1175439",
-      "marketCap": 1387381
+      "marketCap": 1406645
     },
     {
       "securityNumber": "1087022",
-      "price": 30180,
+      "price": 30900,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/1087022",
-      "marketCap": 4197623
+      "marketCap": 4297765
     },
     {
       "securityNumber": "1083955",
-      "price": 29900,
+      "price": 30200,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/1083955",
-      "marketCap": 1435843
+      "marketCap": 1450249
     },
     {
       "securityNumber": "1082007",
-      "price": 684.3,
+      "price": 677,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/1082007",
-      "marketCap": 257170
+      "marketCap": 254426
     },
     {
       "securityNumber": "1178714",
-      "price": 703.6,
+      "price": 734,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/1178714",
-      "marketCap": 898653
+      "marketCap": 937480
     },
     {
       "securityNumber": "1176593",
-      "price": 18420,
+      "price": 19120,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/1176593",
-      "marketCap": 17070682
+      "marketCap": 17719405
     },
     {
       "securityNumber": "1095264",
-      "price": 33000,
+      "price": 34120,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/1095264",
-      "marketCap": 15123284
+      "marketCap": 15636559
     },
     {
       "securityNumber": "1087824",
-      "price": 2062,
+      "price": 2128,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/1087824",
-      "marketCap": 12216354
+      "marketCap": 12607372
     },
     {
       "securityNumber": "445015",
-      "price": 11860,
+      "price": 11810,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/445015",
-      "marketCap": 10977847
+      "marketCap": 10931566
     },
     {
       "securityNumber": "1175116",
-      "price": 16700,
+      "price": 16670,
       "priceUnit": "agorot",
-      "priceDate": "2026-11-27",
+      "priceDate": "2026-11-30",
       "source": "https://www.bizportal.co.il/capitalmarket/quote/generalpage/1175116",
-      "marketCap": 6365724
+      "marketCap": 6354288
     }
   ]
 }
