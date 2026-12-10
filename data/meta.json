@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-09T17:46:11.726Z",
+  "generatedAt": "2026-12-10T19:18:04.833Z",
   "tickersTotal": 59,
   "succeeded": 59,
-  "unchanged": 27,
+  "unchanged": 36,
   "failed": 0,
   "tagCount": 23,
   "failures": [],
   "filings": {
-    "generatedAt": "2026-12-09T17:51:41.332Z",
+    "generatedAt": "2026-12-10T19:24:25.205Z",
     "tickersTotal": 59,
     "fetched": 0,
     "unchanged": 59,
@@ -16,13 +16,17 @@
     "reasons": []
   },
   "releases": {
-    "generatedAt": "2026-12-09T17:51:54.278Z",
+    "generatedAt": "2026-12-10T19:24:38.170Z",
     "tickersTotal": 59,
-    "fetched": 5,
-    "unchanged": 53,
+    "fetched": 3,
+    "unchanged": 54,
     "skipped": 0,
-    "failed": 1,
+    "failed": 2,
     "reasons": [
+      {
+        "ticker": "TSM",
+        "reason": "0001046179-26-000870: no exhibit 99 found"
+      },
       {
         "ticker": "TSM",
         "reason": "0001046179-26-000807: no exhibit 99 found"
@@ -46,6 +50,10 @@
       {
         "ticker": "TSM",
         "reason": "0001046179-26-000728: no exhibit 99 found"
+      },
+      {
+        "ticker": "TSM",
+        "reason": "no release text could be read (previous file kept)"
       },
       {
         "ticker": "CHKP",
