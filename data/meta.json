@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-16T15:07:57.508Z",
+  "generatedAt": "2026-12-17T10:48:55.431Z",
   "tickersTotal": 59,
   "succeeded": 59,
-  "unchanged": 59,
+  "unchanged": 58,
   "failed": 0,
   "tagCount": 23,
   "failures": [],
   "filings": {
-    "generatedAt": "2026-12-16T15:13:46.461Z",
+    "generatedAt": "2026-12-17T10:53:57.549Z",
     "tickersTotal": 59,
-    "fetched": 0,
-    "unchanged": 59,
+    "fetched": 1,
+    "unchanged": 58,
     "skipped": 0,
     "failed": 0,
     "reasons": []
   },
   "releases": {
-    "generatedAt": "2026-12-16T15:13:59.317Z",
+    "generatedAt": "2026-12-17T10:54:10.611Z",
     "tickersTotal": 59,
     "fetched": 2,
     "unchanged": 55,
