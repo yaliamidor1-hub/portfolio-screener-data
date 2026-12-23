@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-22T11:02:23.289Z",
+  "generatedAt": "2026-12-23T11:13:25.334Z",
   "tickersTotal": 59,
   "succeeded": 59,
-  "unchanged": 27,
+  "unchanged": 59,
   "failed": 0,
   "tagCount": 23,
   "failures": [],
   "filings": {
-    "generatedAt": "2026-12-22T11:07:25.519Z",
+    "generatedAt": "2026-12-23T11:18:25.539Z",
     "tickersTotal": 59,
     "fetched": 0,
     "unchanged": 59,
@@ -16,13 +16,17 @@
     "reasons": []
   },
   "releases": {
-    "generatedAt": "2026-12-22T11:07:38.352Z",
+    "generatedAt": "2026-12-23T11:18:38.365Z",
     "tickersTotal": 59,
     "fetched": 2,
     "unchanged": 55,
     "skipped": 0,
     "failed": 2,
     "reasons": [
+      {
+        "ticker": "TSM",
+        "reason": "0001046179-26-000884: no exhibit 99 found"
+      },
       {
         "ticker": "TSM",
         "reason": "0001046179-26-000878: no exhibit 99 found"
@@ -46,10 +50,6 @@
       {
         "ticker": "TSM",
         "reason": "0001046179-26-000800: no exhibit 99 found"
-      },
-      {
-        "ticker": "TSM",
-        "reason": "0001046179-26-000797: no exhibit 99 found"
       },
       {
         "ticker": "TSM",
